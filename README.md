@@ -1,5 +1,7 @@
 # 🎵 Reproductor de Música Android
 
+[English version](README.en.md)
+
 [![Android](https://img.shields.io/badge/Platform-Android-green.svg)](https://android.com/)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-blue.svg)](https://kotlinlang.org/)
 [![License](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
