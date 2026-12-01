@@ -4,7 +4,6 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android-green.svg)](https://android.com/)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-blue.svg)](https://kotlinlang.org/)
-[![License](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 
 ## 📖 Descripción
 
@@ -116,10 +115,6 @@ Este proyecto es parte de mi portafolio personal, pero estoy abierto a sugerenci
 3. Commit de los cambios (`git commit -am 'Añadir nueva característica'`)
 4. Push a la rama (`git push origin feature/nueva-caracteristica`)
 5. Crear un Pull Request
-
-## 📄 Licencia
-
-Proyecto bajo licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
 
 ## 👨‍💻 Autor
 
